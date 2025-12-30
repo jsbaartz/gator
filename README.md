@@ -22,7 +22,7 @@ Go programs are statically compiled binaries.
 Once installed, you can run gator without Go installed.
 
 Install directly from GitHub:
-go install github.com/YOUR_GITHUB_USERNAME/gator@latest
+go install github.com/jsbaartz/gator@latest
 
 
 After install:
@@ -97,3 +97,9 @@ gator agg 30s
 Browse collected posts
 gator browse
 gator browse 10
+
+Build Locally
+git clone https://github.com/jsbaartz/gator
+cd gator
+go build
+./gator
